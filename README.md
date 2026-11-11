@@ -1,6 +1,6 @@
 # Scaling Optimization-Oriented Hypernetworks for Implicit Neural Representations
 
-[Paper (OpenReview)](https://openreview.net/forum?id=a2C8sbYUCs) · NeurIPS 2026
+[Paper (arXiv)](https://arxiv.org/abs/2611.10509) · [Paper (OpenReview)](https://openreview.net/forum?id=a2C8sbYUCs) · NeurIPS 2026
 
 ## Overview
 
